@@ -847,6 +847,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 68.58) (xy 139.7 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19ee646c-4dd0-4722-bef0-0274434be60f")
+	)
+	(wire
+		(pts
 			(xy 165.1 100.33) (xy 172.72 100.33)
 		)
 		(stroke
@@ -867,7 +877,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.775 73.66) (xy 112.395 73.66)
+			(xy 104.775 73.66) (xy 113.03 73.66)
 		)
 		(stroke
 			(width 0)
@@ -897,16 +907,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 68.58) (xy 135.255 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31a8777f-f0cc-435b-80ef-789dd3fbf0e2")
-	)
-	(wire
-		(pts
 			(xy 172.72 107.95) (xy 168.91 107.95)
 		)
 		(stroke
@@ -927,7 +927,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.775 77.47) (xy 112.395 77.47)
+			(xy 104.775 77.47) (xy 113.03 77.47)
 		)
 		(stroke
 			(width 0)
@@ -944,6 +944,16 @@
 			(type default)
 		)
 		(uuid "67eb72db-c160-48ef-aaec-56a41dc45476")
+	)
+	(wire
+		(pts
+			(xy 134.62 71.755) (xy 139.7 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e11ef7-6566-4c22-9ffc-95f22ca5fcd0")
 	)
 	(wire
 		(pts
@@ -997,16 +1007,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 71.755) (xy 135.255 71.755)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a81f2833-b386-4d3b-b081-b85ef02485e0")
-	)
-	(wire
-		(pts
 			(xy 106.045 66.04) (xy 106.045 68.58)
 		)
 		(stroke
@@ -1037,7 +1037,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.315 83.82) (xy 112.395 83.82)
+			(xy 107.315 83.82) (xy 113.03 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1047,7 +1047,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.045 68.58) (xy 112.395 68.58)
+			(xy 106.045 68.58) (xy 113.03 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2144,8 +2144,8 @@
 		)
 	)
 	(sheet
-		(at 112.395 66.04)
-		(size 22.86 20.32)
+		(at 113.03 64.77)
+		(size 21.59 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2158,9 +2158,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "94c71f3c-d4af-48d6-8a1b-560875efeb40")
+		(uuid "24dbcacf-e48d-46e9-96c4-4f566c7edb70")
 		(property "Sheetname" "CAN_Transceiver"
-			(at 112.395 65.3284 0)
+			(at 113.03 64.0584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2171,7 +2171,7 @@
 			)
 		)
 		(property "Sheetfile" "CAN_Transceiver.kicad_sch"
-			(at 112.395 86.9446 0)
+			(at 113.03 86.9446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2182,7 +2182,7 @@
 			)
 		)
 		(property "Date Modified" "05/12/2026"
-			(at 86.995 -60.96 0)
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2193,7 +2193,7 @@
 			)
 		)
 		(property "Author" "Karthik Kurapati"
-			(at 86.995 -60.96 0)
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2203,9 +2203,9 @@
 				)
 			)
 		)
-		(pin "3.3v" input
-			(at 112.395 68.58 180)
-			(uuid "539ab473-ea1d-4f6e-8af8-81009ad6ddcb")
+		(pin "3V3" input
+			(at 113.03 68.58 180)
+			(uuid "7e7cd7b8-1218-4a4d-88fb-591cbaa90e77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2214,18 +2214,8 @@
 			)
 		)
 		(pin "CAN_H" bidirectional
-			(at 112.395 73.66 180)
-			(uuid "b36ef130-ab65-4fa0-bc85-fa3a8341dd25")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CAN_L" bidirectional
-			(at 112.395 77.47 180)
-			(uuid "a3f188cb-3ddf-47d3-9c2a-cf8955b113c2")
+			(at 113.03 73.66 180)
+			(uuid "eaafb2c0-46aa-4af7-a95e-0c036511f141")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2234,8 +2224,8 @@
 			)
 		)
 		(pin "CAN_TX" input
-			(at 135.255 71.755 0)
-			(uuid "66ef09e3-765a-4573-9f83-7c455f38d042")
+			(at 134.62 71.755 0)
+			(uuid "50c2e5cb-43b0-4aa2-86f3-4ecbd1276528")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2244,8 +2234,8 @@
 			)
 		)
 		(pin "GND" input
-			(at 112.395 83.82 180)
-			(uuid "0f250efd-a8c6-474b-8b19-452580a36587")
+			(at 113.03 83.82 180)
+			(uuid "40afada9-0041-4292-b448-1b4b06ce6837")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2254,13 +2244,23 @@
 			)
 		)
 		(pin "CAN_RX" output
-			(at 135.255 68.58 0)
-			(uuid "d3152287-1537-4884-b307-94f10bd11071")
+			(at 134.62 68.58 0)
+			(uuid "169e494e-f034-4d09-93a3-9116cdef6050")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "CAN_L" bidirectional
+			(at 113.03 77.47 180)
+			(uuid "2b33d15f-6c56-4a84-8fad-a954cc32ca07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

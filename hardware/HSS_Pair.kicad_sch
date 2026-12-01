@@ -1826,12 +1826,6 @@
 		(uuid "b807b0d1-d717-44bd-bfb6-1ddcb66a4187")
 	)
 	(junction
-		(at 177.165 84.455)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "017143d4-cbce-4a1a-b39b-e1359a0f92af")
-	)
-	(junction
 		(at 173.99 84.455)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1884,12 +1878,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "583d1f73-5b58-4fcd-ba13-860cd6130b30")
-	)
-	(junction
-		(at 177.165 92.075)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76799fab-d3ae-4321-8b53-f55a54d7c8b4")
 	)
 	(junction
 		(at 138.43 151.13)
@@ -2100,16 +2088,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.165 84.455) (xy 173.99 84.455)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21075f42-f89a-4cbd-ba50-75166ae559dc")
-	)
-	(wire
-		(pts
 			(xy 71.755 137.16) (xy 60.96 137.16)
 		)
 		(stroke
@@ -2227,16 +2205,6 @@
 			(type default)
 		)
 		(uuid "2e6e68da-f8a9-45d9-a894-aabbca00ce2c")
-	)
-	(wire
-		(pts
-			(xy 186.055 84.455) (xy 177.165 84.455)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ee29ed9-7f6f-463d-8442-f8d79032e49e")
 	)
 	(wire
 		(pts
@@ -2550,6 +2518,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 84.455) (xy 186.055 84.455)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff13382-ae46-4594-acd4-411d7f998104")
+	)
+	(wire
+		(pts
 			(xy 36.195 147.32) (xy 36.195 137.16)
 		)
 		(stroke
@@ -2750,16 +2728,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.165 92.075) (xy 173.99 92.075)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b865515e-14aa-41a1-8402-b9247ea518e0")
-	)
-	(wire
-		(pts
 			(xy 173.99 86.995) (xy 170.815 86.995)
 		)
 		(stroke
@@ -2820,7 +2788,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.055 92.075) (xy 177.165 92.075)
+			(xy 173.99 92.075) (xy 186.055 92.075)
 		)
 		(stroke
 			(width 0)
@@ -7280,137 +7248,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 177.165 92.075 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0d29a28a-05dd-4881-adc9-a4b4dc067e22")
-		(property "Reference" "TP32"
-			(at 178.054 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "24VOUT"
-			(at 176.022 96.266 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
-			(at 182.245 92.075 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.245 92.075 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 177.165 92.075 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 177.165 92.075 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 177.165 92.075 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 177.165 92.075 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a82e95db-5195-4910-9216-c21a923e99ac")
-		)
-		(instances
-			(project "PS-PowerDistributionUnit"
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/1d57fdee-2418-4435-ae97-d28030158467"
-					(reference "TP41")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/3e1dda67-cc99-4912-9b53-77c688c0b444"
-					(reference "TP32")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/83a4b0dc-4f87-423f-8cff-81ec7b69755b"
-					(reference "TP38")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/9a4fed0a-9cad-414c-a2d7-99084feee164"
-					(reference "TP47")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/b569e97f-7cae-4639-b563-894389ffb9b1"
-					(reference "TP44")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/e1779edd-9750-42d0-8bd9-b7615dff1a3e"
-					(reference "TP35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 64.77 53.34 0)
 		(unit 1)
@@ -8694,137 +8531,6 @@
 				)
 				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/e1779edd-9750-42d0-8bd9-b7615dff1a3e"
 					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 177.165 84.455 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "508c1efb-fa35-4ac0-bc15-675f76b6c57e")
-		(property "Reference" "TP31"
-			(at 175.26 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "24VOUT"
-			(at 173.228 78.486 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
-			(at 182.245 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.245 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 177.165 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 177.165 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 177.165 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 177.165 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "764aa25f-a1fe-430a-b004-b4dff983bd9a")
-		)
-		(instances
-			(project "PS-PowerDistributionUnit"
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/1d57fdee-2418-4435-ae97-d28030158467"
-					(reference "TP40")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/3e1dda67-cc99-4912-9b53-77c688c0b444"
-					(reference "TP31")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/83a4b0dc-4f87-423f-8cff-81ec7b69755b"
-					(reference "TP37")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/9a4fed0a-9cad-414c-a2d7-99084feee164"
-					(reference "TP46")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/b569e97f-7cae-4639-b563-894389ffb9b1"
-					(reference "TP43")
-					(unit 1)
-				)
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/e1779edd-9750-42d0-8bd9-b7615dff1a3e"
-					(reference "TP34")
 					(unit 1)
 				)
 			)
