@@ -887,7 +887,7 @@
         "uuid": "eb16378f-e371-46a9-bfab-b0d9404d0362"
       }
     ],
-    "used_designators": "C1-84,#PWR1-150,D1-61,J1-25,#FLG1-9,R1-112,IC1-14,Q1-5,F1-16,JP1-2,FB1-2,L1-2,SW1-2,TP1-57,TP_3.3V1,U1-4,Y1,H1-9",
+    "used_designators": "C1-84,D1-61,#PWR1-150,IC1-14,#FLG1-9,R1-112,J1-25,Q1-5,F1-16,JP1-2,FB1-2,L1-2,SW1-2,TP1-57,TP_3.3V1,U1-4,Y1,H1-9",
     "variants": []
   },
   "sheets": [
@@ -900,7 +900,7 @@
       "Power_usb"
     ],
     [
-      "665c1809-34f8-49d7-a396-3bba3bace4aa",
+      "8f4bfc56-0c46-409c-8459-ff4d3be9c8b3",
       "LDO"
     ],
     [

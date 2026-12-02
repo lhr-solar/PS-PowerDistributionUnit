@@ -1765,6 +1765,16 @@
 		)
 		(uuid "1659a423-056b-4aa0-bfa6-ddddba3f8cb5")
 	)
+	(text "NOTE: OUTPUT1 = VOUT2 (pins 9-11), OUTPUT2 = VOUT1 (pins 6-8) \non purpose: the HSS is on the bottom side (mirrored), so \nswapping them keeps the VOUT paths to the fuses from crossing. \nFirmware: OUTPUT1 = CH2, OUTPUT2 = CH1."
+		(exclude_from_sim no)
+		(at 65.278 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1bc18bce-1700-4cb1-9b06-527754aefbaa")
+	)
 	(text "CS protection\n"
 		(exclude_from_sim no)
 		(at 34.798 82.55 0)
@@ -7018,7 +7028,7 @@
 		)
 		(uuid "7dea708d-8fda-4e7c-b5e9-8abe76ddf959")
 	)
-	(hierarchical_label "OUTPUT1"
+	(hierarchical_label "OUTPUT2"
 		(shape output)
 		(at 93.345 137.16 0)
 		(effects
@@ -7040,7 +7050,7 @@
 		)
 		(uuid "f24aeb3b-1ed7-4258-aeae-f7c802065b3c")
 	)
-	(hierarchical_label "OUTPUT2"
+	(hierarchical_label "OUTPUT1"
 		(shape output)
 		(at 92.71 163.195 0)
 		(effects

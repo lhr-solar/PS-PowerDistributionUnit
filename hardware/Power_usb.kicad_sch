@@ -1245,7 +1245,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 54.61) (xy 184.785 54.61)
+			(xy 180.34 54.61) (xy 185.42 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1262,16 +1262,6 @@
 			(type default)
 		)
 		(uuid "278a9f34-742f-4db2-89ac-a6cfc3e72028")
-	)
-	(wire
-		(pts
-			(xy 200.025 54.61) (xy 218.44 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27ebc168-f444-414c-8632-d33c528deeda")
 	)
 	(wire
 		(pts
@@ -1465,7 +1455,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 57.785) (xy 184.785 57.785)
+			(xy 180.34 57.785) (xy 185.42 57.785)
 		)
 		(stroke
 			(width 0)
@@ -1632,6 +1622,16 @@
 			(type default)
 		)
 		(uuid "ef6eb9d7-3a7d-47e3-be09-5eef3a31011e")
+	)
+	(wire
+		(pts
+			(xy 199.39 54.61) (xy 218.44 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f045133d-629c-40e2-86fc-02c3eb464ff4")
 	)
 	(wire
 		(pts
@@ -5004,82 +5004,6 @@
 		)
 	)
 	(sheet
-		(at 184.785 52.07)
-		(size 15.24 7.62)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "665c1809-34f8-49d7-a396-3bba3bace4aa")
-		(property "Sheetname" "LDO"
-			(at 184.785 51.3584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "LDO.kicad_sch"
-			(at 184.785 60.2746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "GND" input
-			(at 184.785 57.785 180)
-			(uuid "3167b9c1-3ec3-4b6b-944b-5a4bde9b2ac5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Vin" input
-			(at 184.785 54.61 180)
-			(uuid "ac44ebd8-a1aa-4588-abfc-019d98405e8f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Vout" output
-			(at 200.025 54.61 0)
-			(uuid "4de0f464-2dbd-4b49-8a1c-4cd8d4368171")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "PS-PowerDistributionUnit"
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/e5e6ee2e-1d09-4fff-9eef-bc055f220fc3"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 63.5 110.49)
 		(size 31.75 29.21)
 		(exclude_from_sim no)
@@ -5183,6 +5107,82 @@
 			(project "PS-PowerDistributionUnit"
 				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/e5e6ee2e-1d09-4fff-9eef-bc055f220fc3"
 					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 52.07)
+		(size 13.97 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8f4bfc56-0c46-409c-8459-ff4d3be9c8b3")
+		(property "Sheetname" "LDO"
+			(at 185.42 51.3584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LDO.kicad_sch"
+			(at 185.42 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" input
+			(at 185.42 57.785 180)
+			(uuid "083c5a1b-b214-4df8-b5f4-972a7a448413")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vin" input
+			(at 185.42 54.61 180)
+			(uuid "009696b9-e8ec-4b5d-bc93-e1d022236170")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vout" output
+			(at 199.39 54.61 0)
+			(uuid "bfaf98f5-436b-4e2a-b3ed-e12769c65eb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PS-PowerDistributionUnit"
+				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362/e5e6ee2e-1d09-4fff-9eef-bc055f220fc3"
+					(page "3")
 				)
 			)
 		)
