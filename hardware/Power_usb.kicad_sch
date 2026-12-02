@@ -1096,6 +1096,12 @@
 		(uuid "ab3e3a38-baff-4cf1-bbd9-614637f1ee6d")
 	)
 	(junction
+		(at 226.695 118.745)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b23dccd-afaa-432b-8872-0b1dfccbcc82")
+	)
+	(junction
 		(at 159.385 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1124,12 +1130,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73cc1d0a-b66b-46c2-8ebb-40e1de8869c5")
-	)
-	(junction
-		(at 226.695 118.745)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f2fd8e6-d037-49c3-bb56-56b12d7d76cc")
 	)
 	(junction
 		(at 121.285 118.745)
@@ -1172,6 +1172,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e90ecfc2-4f4a-4e32-ae9e-269edfa4cde1")
+	)
+	(wire
+		(pts
+			(xy 226.695 118.745) (xy 231.775 118.745)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03004260-31ab-4c83-9445-dccc6fd0f6b7")
 	)
 	(wire
 		(pts
@@ -1635,16 +1645,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 118.745) (xy 226.695 118.745)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5224e26-7e74-4c2b-8425-87a978eea614")
-	)
-	(wire
-		(pts
 			(xy 55.245 136.525) (xy 63.5 136.525)
 		)
 		(stroke
@@ -1692,16 +1692,6 @@
 			(type default)
 		)
 		(uuid "ffbc7cfe-21f7-4e05-b839-a7c4fa3cafc0")
-	)
-	(label "+12V_HSS"
-		(at 241.3 118.745 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "12de4088-0efc-494b-960d-0fae706758e4")
 	)
 	(label "Buck_5V"
 		(at 173.355 59.69 180)
@@ -1786,6 +1776,17 @@
 			(justify right)
 		)
 		(uuid "4b0be48b-c986-4681-9dea-39364cb0fc12")
+	)
+	(hierarchical_label "+12V_HSS"
+		(shape output)
+		(at 231.775 118.745 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "62643c32-d5ac-41af-9483-67751020f3b7")
 	)
 	(hierarchical_label "+5V"
 		(shape output)

@@ -5619,7 +5619,7 @@
 	(footprint "LHRS_Passives:CDSOT23-T24CAN"
 		(layer "F.Cu")
 		(uuid "161fb982-345e-470a-8c9f-99512670c17c")
-		(at 417.6325 141.66)
+		(at 359.6625 140.93)
 		(descr "CDSOT23-T24CAN")
 		(tags "TVS Diode (Bi-directional)")
 		(property "Reference" "D55"
@@ -9681,7 +9681,7 @@
 	(footprint "LHRS_Special:RGB_LED"
 		(layer "F.Cu")
 		(uuid "2fc264a1-3605-47de-89f2-e3d32e51ef36")
-		(at 362.4425 129.13)
+		(at 368.43 117.64)
 		(property "Reference" "D5"
 			(at -0.016025 -1.577007 0)
 			(layer "F.SilkS")
@@ -16033,7 +16033,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "4ae7d29c-0e13-46c7-858d-fd6434f108e9")
-		(at 408.4675 141.12)
+		(at 347.58 148.9)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R97"
@@ -19763,7 +19763,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5b4b398a-e47b-4090-b614-5f0dbb0ad19d")
-		(at 417.6375 137.88)
+		(at 363.5125 149.08)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C76"
@@ -21632,7 +21632,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "62b95510-eb6a-4864-b90b-208409a0d047")
-		(at 408.4675 131.08)
+		(at 347.58 138.86)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C77"
@@ -23956,7 +23956,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "701dc1fd-856c-48d9-b620-9f0ae99c4c7b")
-		(at 408.4675 133.59)
+		(at 347.58 141.37)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C78"
@@ -37455,13 +37455,13 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "9dcd4de0-97f7-4bfb-8b79-4802fd1b8c4b")
-		(at 412.9375 138.67)
+		(at 352.05 146.45)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "JP2"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
-			(uuid "1b316ff2-83ac-4c69-8450-c9265ab0963d")
+			(uuid "0c5912b2-a50f-469b-9943-ca41c31b7fe1")
 			(effects
 				(font
 					(size 1 1)
@@ -37472,7 +37472,7 @@
 		(property "Value" "TRM"
 			(at 0 4.92 0)
 			(layer "F.Fab")
-			(uuid "01985bf7-a40e-4dfd-b69c-a522ba3128be")
+			(uuid "c27f4ca3-ff98-4d9d-a957-661e12fbc00b")
 			(effects
 				(font
 					(size 1 1)
@@ -37484,7 +37484,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "356235ab-909f-48f0-954d-b7706c2054c9")
+			(uuid "8af1f9b4-5cdc-4a68-a03c-762ab17c9110")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37495,7 +37495,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b5632b5f-7176-41a3-8f02-209b1255851e")
+			(uuid "b1f51b52-43bc-4546-98af-d01d420207f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38448,7 +38448,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "a607f304-f11e-4ed5-9f21-8f09bf5763a9")
-		(at 367.1625 118.55)
+		(at 373.15 107.06)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J13"
@@ -39856,7 +39856,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a8c251ce-0634-4b24-8229-863852845e3b")
-		(at 408.4675 138.61)
+		(at 347.58 146.39)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R88"
@@ -54225,7 +54225,7 @@
 	(footprint "LHRS_Passives:TCAN3413DR"
 		(layer "F.Cu")
 		(uuid "fb013897-41fe-4a22-8ac5-a0291676cefc")
-		(at 414.8925 133.1)
+		(at 354.005 140.88)
 		(descr "D0008A")
 		(tags "Integrated Circuit")
 		(property "Reference" "IC9"
@@ -55608,7 +55608,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "fe67c369-cff9-4745-a5d8-a0230a788b53")
-		(at 408.4675 136.1)
+		(at 347.58 143.88)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C79"
@@ -99964,8 +99964,8 @@
 		(uuid "6e4d0e1d-f5c7-41ca-8aba-b28a3713f93e")
 	)
 	(gr_rect
-		(start 183.4525 88.705)
-		(end 210.2275 122.1275)
+		(start 185.265 92.9)
+		(end 211.6 126.3225)
 		(stroke
 			(width 0.1)
 			(type default)
