@@ -2237,6 +2237,12 @@
 		(uuid "702816b0-7a19-4607-8de2-f3c68cd12b35")
 	)
 	(junction
+		(at 169.545 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7319ce37-f8a7-4eb2-bcc4-25932580e9c3")
+	)
+	(junction
 		(at 249.555 102.235)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2259,12 +2265,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "81e9c46b-969c-4bdc-89be-f16d5554ce04")
-	)
-	(junction
-		(at 169.545 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "823d6052-91ff-4944-a111-7d0dd1e086e2")
 	)
 	(junction
 		(at 122.555 36.83)
@@ -2399,10 +2399,6 @@
 		(uuid "652ef58a-c368-4b4b-92f2-064ba9af0002")
 	)
 	(no_connect
-		(at 194.945 38.735)
-		(uuid "a76da8cb-450f-42fb-81cc-7a8cfe2955d3")
-	)
-	(no_connect
 		(at 120.015 158.115)
 		(uuid "aebe4bbf-a506-4874-b463-15afff02217a")
 	)
@@ -2411,7 +2407,7 @@
 		(uuid "b32842a4-0f33-4cf7-8a1f-4a3cec772dd5")
 	)
 	(no_connect
-		(at 218.44 38.735)
+		(at 219.075 28.575)
 		(uuid "dbbd17d5-75c8-4fdb-83f9-9f1b5b8b28c5")
 	)
 	(no_connect
@@ -2429,10 +2425,6 @@
 	(no_connect
 		(at 241.3 132.08)
 		(uuid "ea762049-496d-47ad-a161-2e9cdcec03e3")
-	)
-	(no_connect
-		(at 219.075 28.575)
-		(uuid "ea7e03a3-1984-45b8-b50f-775352535550")
 	)
 	(no_connect
 		(at 120.015 148.59)
@@ -3315,7 +3307,7 @@
 	)
 	(wire
 		(pts
-			(xy 169.545 73.66) (xy 175.26 73.66)
+			(xy 169.545 73.66) (xy 182.245 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4213,7 +4205,7 @@
 		)
 		(uuid "162f39d8-254a-43aa-89c9-41baa84ffef9")
 	)
-	(label "DEI_LIGHTS"
+	(label "12V_MIKA"
 		(at 215.265 67.945 0)
 		(effects
 			(font
@@ -4233,7 +4225,7 @@
 		)
 		(uuid "1ddde328-af3c-4228-bced-4d1fb0e6041f")
 	)
-	(label "OUTPUT12"
+	(label "12V_DEI"
 		(at 182.88 121.92 180)
 		(effects
 			(font
@@ -4293,7 +4285,7 @@
 		)
 		(uuid "2ce00c6f-24b4-4f31-8a24-302042124157")
 	)
-	(label "MIKA_ROUTER"
+	(label "12V_TELEM"
 		(at 215.265 73.025 0)
 		(effects
 			(font
@@ -4353,7 +4345,7 @@
 		)
 		(uuid "3b986b6d-ae46-4d92-826e-fbda9dd265b0")
 	)
-	(label "MIKA_MAIN"
+	(label "12V_ROUTER"
 		(at 215.265 70.485 0)
 		(effects
 			(font
@@ -4423,7 +4415,7 @@
 		)
 		(uuid "6176ffbe-8e86-46d1-b300-920e138baa2e")
 	)
-	(label "OUTPUT11"
+	(label "12V_LIGHTS"
 		(at 218.44 102.235 0)
 		(effects
 			(font
@@ -4463,7 +4455,7 @@
 		)
 		(uuid "6bc99e16-1ab2-4584-8ce1-9f6a41706941")
 	)
-	(label "DEI_LIGHTS"
+	(label "12V_MIKA"
 		(at 182.88 36.83 180)
 		(effects
 			(font
@@ -4473,7 +4465,7 @@
 		)
 		(uuid "7289252b-9127-4347-abdf-679eb48045d6")
 	)
-	(label "OUTPUT11"
+	(label "12V_LIGHTS"
 		(at 182.88 113.03 180)
 		(effects
 			(font
@@ -4493,7 +4485,7 @@
 		)
 		(uuid "7b962d6f-48e5-464d-aea9-262b356af5be")
 	)
-	(label "MIKA_TELEM"
+	(label "12V_VCU"
 		(at 183.515 64.77 180)
 		(effects
 			(font
@@ -4533,7 +4525,7 @@
 		)
 		(uuid "844a1319-6ebc-4d32-bc54-055718ae1d96")
 	)
-	(label "MIKA_ROUTER"
+	(label "12V_TELEM"
 		(at 183.515 55.88 180)
 		(effects
 			(font
@@ -4543,7 +4535,7 @@
 		)
 		(uuid "84b0eeec-1dd7-44ff-bd55-584036b8aaf3")
 	)
-	(label "MIKA_MAIN"
+	(label "12V_ROUTER"
 		(at 182.245 46.99 180)
 		(effects
 			(font
@@ -4553,7 +4545,7 @@
 		)
 		(uuid "87f39188-6b92-437d-9a11-7240fa9ad071")
 	)
-	(label "DEI_PWR"
+	(label "12V_MOCO"
 		(at 182.88 27.94 180)
 		(effects
 			(font
@@ -4583,7 +4575,7 @@
 		)
 		(uuid "999fb967-7786-4e0a-b8a7-8d682bf389ab")
 	)
-	(label "VCU"
+	(label "OUTPUT6"
 		(at 215.265 78.105 0)
 		(effects
 			(font
@@ -4623,7 +4615,7 @@
 		)
 		(uuid "b9af0baf-bf12-4ea8-8d25-8933e319ee51")
 	)
-	(label "MIKA_TELEM"
+	(label "12V_VCU"
 		(at 215.265 75.565 0)
 		(effects
 			(font
@@ -4663,7 +4655,7 @@
 		)
 		(uuid "db4ea3df-0a0a-4f0d-9a43-53a2cb2218ab")
 	)
-	(label "OUTPUT12"
+	(label "12V_DEI"
 		(at 218.44 104.775 0)
 		(effects
 			(font
@@ -4673,8 +4665,8 @@
 		)
 		(uuid "dde9f23e-f580-4032-8e4e-21f09fe7af73")
 	)
-	(label "VCU"
-		(at 175.26 73.66 180)
+	(label "OUTPUT6"
+		(at 182.245 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4723,7 +4715,7 @@
 		)
 		(uuid "e976e9e5-8738-4648-9834-2dc310d159d4")
 	)
-	(label "DEI_PWR"
+	(label "12V_MOCO"
 		(at 215.265 65.405 0)
 		(effects
 			(font
@@ -5272,7 +5264,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_MIKA_ROUTER"
+		(property "Value" "12VOUT_TELEM"
 			(at 163.957 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6790,7 +6782,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_VCU"
+		(property "Value" "12VOUT_6"
 			(at 163.957 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6912,7 +6904,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_MIKA_TELEM"
+		(property "Value" "12VOUT_VCU"
 			(at 163.957 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7034,7 +7026,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_MIKA_MAIN"
+		(property "Value" "12VOUT_ROUTER"
 			(at 163.957 39.624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7411,7 +7403,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_DEI_PWR"
+		(property "Value" "12VOUT_MOCO"
 			(at 163.957 20.574 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7945,7 +7937,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_DEI_LIGHTS"
+		(property "Value" "12VOUT_MIKA"
 			(at 163.957 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8272,162 +8264,6 @@
 			(project "PS-PowerDistributionUnit"
 				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 194.945 36.195 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "79e8f2bd-ca9a-429f-97bb-9c52df8a7f39")
-		(property "Reference" "H3"
-			(at 198.12 33.6549 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 198.12 36.1949 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC MFG P/N" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "STANDARD" ""
-			(at 194.945 36.195 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9139e45f-b84f-42db-8818-d82185ce1307")
-		)
-		(instances
-			(project "PS-PowerDistributionUnit"
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362"
-					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -8846,7 +8682,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 218.44 36.195 0)
+		(at 219.075 26.035 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8856,8 +8692,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81e193f5-c46f-460d-a5ee-8ec96a4e02dd")
-		(property "Reference" "H4"
-			(at 220.98 33.6549 0)
+		(property "Reference" "H2"
+			(at 222.25 23.4949 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8868,7 +8704,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 220.98 36.1949 0)
+			(at 222.25 26.0349 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8879,7 +8715,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8890,7 +8726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8901,7 +8737,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8912,7 +8748,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8923,7 +8759,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8934,7 +8770,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8945,7 +8781,7 @@
 			)
 		)
 		(property "LCSC MFG P/N" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8956,7 +8792,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8967,7 +8803,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8978,7 +8814,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 218.44 36.195 0)
+			(at 219.075 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8994,7 +8830,7 @@
 		(instances
 			(project "PS-PowerDistributionUnit"
 				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362"
-					(reference "H4")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -11607,162 +11443,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 219.075 26.035 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ca2c41a7-7f2e-498e-9dbd-af1ff84b3aa5")
-		(property "Reference" "H2"
-			(at 222.25 23.4949 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 222.25 26.0349 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_TopBottom"
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC MFG P/N" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "STANDARD" ""
-			(at 219.075 26.035 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8eb62d09-c89a-4fe6-99d0-972da9450268")
-		)
-		(instances
-			(project "PS-PowerDistributionUnit"
-				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 271.78 35.56 0)
 		(unit 1)
@@ -12494,7 +12174,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_11"
+		(property "Value" "12VOUT_LIGHTS"
 			(at 163.83 107.315 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12771,7 +12451,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12VOUT_12"
+		(property "Value" "12VOUT_DEI"
 			(at 163.83 116.205 0)
 			(show_name no)
 			(do_not_autoplace no)

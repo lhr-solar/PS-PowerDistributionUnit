@@ -1711,7 +1711,7 @@
 	)
 	(rectangle
 		(start 109.22 121.92)
-		(end 167.64 160.02)
+		(end 175.26 160.02)
 		(stroke
 			(width 0)
 			(type default)
@@ -2488,7 +2488,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.925 151.13) (xy 150.495 151.13)
+			(xy 166.37 151.13) (xy 150.495 151.13)
 		)
 		(stroke
 			(width 0)
@@ -6885,8 +6885,8 @@
 		)
 		(uuid "54d0b56e-4b2a-4a77-8ec5-b409bf75b53a")
 	)
-	(label "FLT_WAKE"
-		(at 161.925 151.13 180)
+	(label "FLT_WAKE_HSS"
+		(at 166.37 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6965,7 +6965,7 @@
 		)
 		(uuid "cab52596-1281-49c8-96b9-fa60115434c7")
 	)
-	(label "FLT_WAKE"
+	(label "FLT_WAKE_HSS"
 		(at 110.49 94.615 0)
 		(effects
 			(font
