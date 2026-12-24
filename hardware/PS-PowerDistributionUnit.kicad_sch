@@ -2200,10 +2200,6 @@
 		(uuid "49fdbb20-43b4-46ab-b53c-5b9678d9ccea")
 	)
 	(no_connect
-		(at 228.6 132.08)
-		(uuid "59891e32-3016-496d-963e-58ccbcc3ac77")
-	)
-	(no_connect
 		(at 241.3 134.62)
 		(uuid "652ef58a-c368-4b4b-92f2-064ba9af0002")
 	)
@@ -2230,10 +2226,6 @@
 	(no_connect
 		(at 120.015 153.67)
 		(uuid "e216217d-845a-4706-a7b0-27312270d593")
-	)
-	(no_connect
-		(at 241.3 132.08)
-		(uuid "ea762049-496d-47ad-a161-2e9cdcec03e3")
 	)
 	(no_connect
 		(at 120.015 148.59)
@@ -2503,6 +2495,16 @@
 			(type default)
 		)
 		(uuid "2bd905df-8c40-4a2f-8fd9-0f48afad4b88")
+	)
+	(wire
+		(pts
+			(xy 217.805 132.08) (xy 228.6 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ef78256-e506-48de-b185-aac8d9e1ff22")
 	)
 	(wire
 		(pts
@@ -3326,6 +3328,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 132.08) (xy 256.54 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1260d73-73d2-460d-a50f-93ff76b5aa89")
+	)
+	(wire
+		(pts
 			(xy 217.805 121.92) (xy 228.6 121.92)
 		)
 		(stroke
@@ -3693,6 +3705,16 @@
 			(type default)
 		)
 		(uuid "da7301a5-f22c-4a57-9fab-e6aeba80a800")
+	)
+	(wire
+		(pts
+			(xy 241.3 132.08) (xy 256.54 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dace4c4b-09e1-490d-8242-0a5c6b2d509d")
 	)
 	(wire
 		(pts
@@ -4143,6 +4165,16 @@
 			(justify right bottom)
 		)
 		(uuid "43a224b1-1f74-4536-862a-9460714790f1")
+	)
+	(label "12V_INPUT"
+		(at 217.805 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4562cdfc-f122-4d21-91cc-5bd3c94eb457")
 	)
 	(label "SCLK"
 		(at 33.02 156.845 0)
@@ -12253,6 +12285,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 256.54 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e80744a9-8c62-4f14-8d88-3e552bef3000")
+		(property "Reference" "#PWR0137"
+			(at 256.54 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 256.54 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 256.54 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2caf4e1-0fd5-4910-88f7-98ba0e6f08c7")
+		)
+		(instances
+			(project "PS-PowerDistributionUnit"
+				(path "/eb16378f-e371-46a9-bfab-b0d9404d0362"
+					(reference "#PWR0137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lhrs_connectors:CAN_DEBUG_NANO_01x04")
 		(at 146.685 154.305 0)
 		(unit 1)
@@ -13356,7 +13465,7 @@
 			)
 		)
 		(pin "PA8" bidirectional
-			(at 120.015 121.92 0)
+			(at 120.015 88.9 0)
 			(uuid "65a79049-6943-4f75-86e0-8afb62f0c1f4")
 			(effects
 				(font
@@ -13436,7 +13545,7 @@
 			)
 		)
 		(pin "PB15" bidirectional
-			(at 120.015 115.57 0)
+			(at 120.015 82.55 0)
 			(uuid "2b8661e2-06b0-4d21-a08d-122c0d2dbe08")
 			(effects
 				(font
@@ -13456,7 +13565,7 @@
 			)
 		)
 		(pin "PB3" bidirectional
-			(at 120.015 82.55 0)
+			(at 120.015 115.57 0)
 			(uuid "037f94e3-bfa9-441b-ad25-135f12dd0219")
 			(effects
 				(font
@@ -13466,7 +13575,7 @@
 			)
 		)
 		(pin "PB4" bidirectional
-			(at 120.015 88.9 0)
+			(at 120.015 121.92 0)
 			(uuid "6ec9bdda-4b6c-4ee4-ae39-d5fa2eea9051")
 			(effects
 				(font
