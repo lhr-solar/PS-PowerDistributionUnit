@@ -217,7 +217,8 @@
         0.5,
         0.7,
         1.0,
-        1.2
+        1.2,
+        2.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {

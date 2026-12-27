@@ -5680,7 +5680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded"
 			(at 260.35 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11859,7 +11859,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded"
 			(at 254.635 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13654,7 +13654,7 @@
 				(justify right)
 			)
 		)
-		(pin "USB_DM" bidirectional
+		(pin "USB_DN" bidirectional
 			(at 80.645 48.895 180)
 			(uuid "dfdf1e4e-b6fb-4329-b5ad-fa45d0705fe8")
 			(effects
@@ -14487,7 +14487,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_DM" bidirectional
+		(pin "USB_DN" bidirectional
 			(at 54.61 48.895 0)
 			(uuid "fea5e652-23e9-4717-934e-ed113e249fe2")
 			(effects

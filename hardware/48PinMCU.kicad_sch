@@ -55919,7 +55919,7 @@
 		)
 		(uuid "e05a2a50-c975-4a70-9f3c-1d2636535876")
 	)
-	(hierarchical_label "USB_DM"
+	(hierarchical_label "USB_DN"
 		(shape bidirectional)
 		(at 121.92 64.77 0)
 		(effects

@@ -7799,7 +7799,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24V_VBB"
+		(property "Value" "12V_VBB"
 			(at 109.728 78.486 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7810,7 +7810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded"
 			(at 118.745 84.455 0)
 			(hide yes)
 			(show_name no)

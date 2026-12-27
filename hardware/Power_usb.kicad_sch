@@ -1575,7 +1575,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 130.175) (xy 100.965 130.175)
+			(xy 95.25 135.255) (xy 100.965 135.255)
 		)
 		(stroke
 			(width 0)
@@ -1615,7 +1615,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 135.255) (xy 100.965 135.255)
+			(xy 95.25 130.175) (xy 100.965 130.175)
 		)
 		(stroke
 			(width 0)
@@ -1713,26 +1713,6 @@
 		)
 		(uuid "4c67adf8-2127-4bf7-b657-9c85a6f5fda4")
 	)
-	(label "D-"
-		(at 97.155 135.255 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "611ced9f-ff77-43cc-bb80-9ad22fdacdca")
-	)
-	(label "D+"
-		(at 97.155 130.175 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aecde23c-750e-49ba-86dd-f61f6738a10b")
-	)
 	(hierarchical_label "12V_INPUT"
 		(shape input)
 		(at 69.85 55.245 180)
@@ -1746,7 +1726,7 @@
 	)
 	(hierarchical_label "USB_DP"
 		(shape bidirectional)
-		(at 100.965 135.255 0)
+		(at 100.965 130.175 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1755,9 +1735,9 @@
 		)
 		(uuid "133f5e5e-d79c-4068-a38f-6cdc82916204")
 	)
-	(hierarchical_label "USB_DM"
+	(hierarchical_label "USB_DN"
 		(shape bidirectional)
-		(at 100.965 130.175 0)
+		(at 100.965 135.255 0)
 		(effects
 			(font
 				(size 1.27 1.27)
